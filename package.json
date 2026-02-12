@@ -1,0 +1,32 @@
+{
+  "name": "linq",
+  "version": "0.1.0",
+  "description": "OpenClaw Linq channel plugin — iMessage, RCS & SMS via Linq API",
+  "type": "module",
+  "main": "index.ts",
+  "dependencies": {
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "openclaw": "*"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "channel": {
+      "id": "linq",
+      "label": "Linq",
+      "selectionLabel": "Linq (iMessage / RCS / SMS)",
+      "detailLabel": "Linq",
+      "blurb": "iMessage, RCS & SMS via the Linq cloud API.",
+      "aliases": [
+        "lq"
+      ],
+      "preferOver": [
+        "imessage"
+      ],
+      "order": 70
+    }
+  }
+}
